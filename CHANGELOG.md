@@ -81,7 +81,7 @@ We have structured the toolkit to handle the complex parts of Discord integratio
 
 ### 🔗 Ready to build your Discord game?
 
-[![Get Toolkit](https://img.shields.io/badge/🎮_GET_TOOLKIT-5865F2?style=for-the-badge&logoColor=white)](https://share.google/LNOg8Qmtw82PKI8DY)
+[![Get Toolkit](https://img.shields.io/badge/🎮_GET_TOOLKIT-5865F2?style=for-the-badge&logoColor=white)](https://share.google/MfEp4dH8Rz8B7Uocj)
 
 </div>
 
@@ -114,7 +114,7 @@ Once the server is running, you can test your game locally. To test it inside Di
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/LNOg8Qmtw82PKI8DY)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/MfEp4dH8Rz8B7Uocj)
 
 </div>
 
@@ -177,7 +177,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/LNOg8Qmtw82PKI8DY)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/MfEp4dH8Rz8B7Uocj)
 
 <sub>Crafted with precision and ❤️ by the Phaser Discord Activities community</sub>
 
@@ -214,7 +214,7 @@ We have structured the toolkit to handle the complex parts of Discord integratio
 
 ### 🔗 Ready to build your Discord game?
 
-[![Get Toolkit](https://img.shields.io/badge/🎮_GET_TOOLKIT-5865F2?style=for-the-badge&logoColor=white)](https://share.google/LNOg8Qmtw82PKI8DY)
+[![Get Toolkit](https://img.shields.io/badge/🎮_GET_TOOLKIT-5865F2?style=for-the-badge&logoColor=white)](https://share.google/MfEp4dH8Rz8B7Uocj)
 
 </div>
 
@@ -247,7 +247,7 @@ Once the server is running, you can test your game locally. To test it inside Di
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/LNOg8Qmtw82PKI8DY)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/MfEp4dH8Rz8B7Uocj)
 
 </div>
 
@@ -310,7 +310,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/LNOg8Qmtw82PKI8DY)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/MfEp4dH8Rz8B7Uocj)
 
 <sub>Crafted with precision and ❤️ by the Phaser Discord Activities community</sub>
 
